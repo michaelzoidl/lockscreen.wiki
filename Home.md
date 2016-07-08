@@ -1,3 +1,4 @@
+# Using `lockscreen()` with ES5
 When you reading this you maybe want use `lockscreen()` in your ES5 Code.
 It's no big deal - just check this out:
 
